@@ -1,0 +1,31 @@
+{
+  "proveedores_conocidos": [
+    "ABB",
+    "SIEMENS",
+    "SIEMENS ENERGY",
+    "SCHNEIDER ELECTRIC",
+    "ENDRESS+HAUSER",
+    "REPSOL",
+    "SACYR",
+    "ARCELORMITTAL"
+  ],
+  "tipos_documento": [
+    "Plano",
+    "Informe tecnico",
+    "Informe de inspeccion",
+    "Pedido",
+    "Factura",
+    "Oferta",
+    "Certificado",
+    "Memoria tecnica",
+    "Especificacion tecnica"
+  ],
+  "reglas": [
+    "Si aparece PLANO, ESQUEMA, DWG o REV, probablemente es un Plano.",
+    "Si aparece INFORME, INSPECCION, REVISION o CONCLUSION, probablemente es un Informe tecnico.",
+    "Si aparece PEDIDO, ORDEN DE COMPRA o MATERIAL SOLICITADO, probablemente es un Pedido.",
+    "Si una etiqueta aparece sola en una linea y el valor aparece en la linea siguiente, asociar el valor a esa etiqueta.",
+    "No inventar campos si no hay evidencia suficiente.",
+    "Corregir errores OCR evidentes solo si el significado es claro."
+  ]
+}
